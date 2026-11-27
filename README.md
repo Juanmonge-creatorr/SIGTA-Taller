@@ -5,6 +5,12 @@ Aplicación web para administrar un taller automotriz. Cubre clientes, vehículo
 Proyecto de **Análisis y Diseño de Sistemas (Fase 3)** · Universidad Don Bosco
 Juan Carlos Monge Ventura · MV253544
 
+| | Enlace |
+|---|---|
+| Aplicación en línea | https://juanmonge-creatorr.github.io/SIGTA-Taller/ |
+| Repositorio | https://github.com/Juanmonge-creatorr/SIGTA-Taller |
+| Tablero Scrum (Trello) | https://trello.com/b/nYHCAVYZ |
+
 ## Cómo ejecutarlo
 
 No necesita instalación ni servidor.
@@ -82,4 +88,4 @@ La prueba recorre los flujos de los tres roles, comprueba 26 reglas y guarda cap
 
 ## Scrum
 
-El backlog con las 19 historias de usuario y los 3 sprints está en [`docs/BACKLOG.md`](docs/BACKLOG.md). El tablero de seguimiento está en Trello.
+El backlog con las 19 historias de usuario y los 3 sprints está en [`docs/BACKLOG.md`](docs/BACKLOG.md). El tablero de seguimiento está en [Trello](https://trello.com/b/nYHCAVYZ).
